@@ -38,7 +38,7 @@ cal.serve(res);
 ```ts
 res.writeHead(200, {
     'Content-Type': 'text/calendar; charset=utf-8',
-    'Content-Disposition': `attachment; filename="calendar.ics"`
+    'Content-Disposition': 'attachment; filename="calendar.ics"'
 });
 
 res.end(this.toString());
