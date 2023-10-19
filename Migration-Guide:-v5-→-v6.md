@@ -1,3 +1,15 @@
+In version 6 some breaking changes were made to make `ical-generator` even better. For more details on why these changes were made, check out these tickets:
+
+* https://github.com/sebbo2002/ical-generator/issues/344
+* https://github.com/sebbo2002/ical-generator/issues/467
+* https://github.com/sebbo2002/ical-generator/issues/478
+* https://github.com/sebbo2002/ical-generator/issues/511
+* https://github.com/sebbo2002/ical-generator/issues/517
+* https://github.com/sebbo2002/ical-generator/issues/519
+
+<br />
+<br />
+
 ###  `Calendar.save()` / `saveSync()` was removed
 
 #### Before
